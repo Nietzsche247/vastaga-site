@@ -1,9 +1,9 @@
-/* Cartographer public site.
+/* Vastaga public site.
    Progressive enhancement only: the submit button is disabled until this
    script runs, so a JS-less browser can never fire a bare GET with form
    fields in the URL. Three modes, decided by config (stamped at build and
-   mirrored in config.js): Supabase POST, mailto compose, or — with nothing
-   configured — an honest "not taking entries yet" notice. No tracking, no
+   mirrored in config.js): Supabase POST, mailto compose, or, with nothing
+   configured, an honest "not taking entries yet" notice. No tracking, no
    storage, no third-party calls beyond the configured waitlist endpoint,
    and that only on an explicit submit. */
 (function () {
@@ -30,8 +30,8 @@
      the adjacent snippet text, only on click. Feedback goes three ways:
      the visible label, the accessible name (kept in sync so the announced
      name matches what sighted users see), and a shared role=status live
-     region. The button is never disabled — that would drop keyboard focus
-     mid-page — a re-entry flag absorbs double-clicks instead. */
+     region. The button is never disabled, that would drop keyboard focus
+     mid-page, a re-entry flag absorbs double-clicks instead. */
   var copyButtons = document.querySelectorAll("[data-copy]");
   var copyStatus = null;
   if (copyButtons.length) {
@@ -52,7 +52,7 @@
         var originalText = button.textContent;
         var originalLabel = button.getAttribute("aria-label");
         button.textContent = label;
-        button.setAttribute("aria-label", label + " — " + originalLabel);
+        button.setAttribute("aria-label", label + ", " + originalLabel);
         button.classList.add("is-flashing");
         copyStatus.textContent = announcement;
         window.setTimeout(function () {
@@ -65,10 +65,10 @@
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(
           function () { flash("Copied", "Copied to clipboard."); },
-          function () { flash("Select + copy", "Copy failed — select the snippet text and copy it manually."); }
+          function () { flash("Select + copy", "Copy failed, select the snippet text and copy it manually."); }
         );
       } else {
-        flash("Select + copy", "Automatic copy isn't available here — select the snippet text and copy it manually.");
+        flash("Select + copy", "Automatic copy isn't available here, select the snippet text and copy it manually.");
       }
     });
   });
@@ -119,7 +119,7 @@
       "&body=" + encodeURIComponent(body);
     showDone(
       "One send left.",
-      "Your mail app should have opened with the note ready — press send there and you're on the list."
+      "Your mail app should have opened with the note ready, press send there and you're on the list."
     );
   }
 
@@ -169,7 +169,7 @@
         .catch(function () {
           submitting = false;
           showNotice(
-            "That didn't go through — the waitlist service may be unreachable. Nothing was stored; please try again in a moment."
+            "That didn't go through, the waitlist service may be unreachable. Nothing was stored; please try again in a moment."
           );
         });
       return;
@@ -182,7 +182,7 @@
 
     /* Nothing configured: say so instead of faking a signup. */
     showNotice(
-      "This copy of the site isn't taking waitlist entries yet — no address has been published. Nothing was stored; please check back soon."
+      "This copy of the site isn't taking waitlist entries yet, no address has been published. Nothing was stored; please check back soon."
     );
   });
 })();

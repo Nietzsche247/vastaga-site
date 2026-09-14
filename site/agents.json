@@ -1,7 +1,7 @@
 {
-  "name": "Cartographer",
+  "name": "Vastaga",
   "category": "relationship memory",
-  "summary": "Maps an operator's working relationships from their own correspondence — consent per source, receipts on every claim — and serves that map to AI agents over the Model Context Protocol as context and constraints for drafting. Nothing sends itself.",
+  "summary": "Maps an operator's working relationships from their own correspondence, consent per source, receipts on every claim, and serves that map to AI agents over the Model Context Protocol as context and constraints for drafting. Nothing sends itself.",
   "status": "in development, pre-launch",
   "notice": "Descriptive metadata, not a live endpoint. This file documents the MCP surface of the real build so agents can discover it. The repository is not yet public and no hosted server exists yet; tools marked 'planned' are not in the shipped server.",
   "interface": {

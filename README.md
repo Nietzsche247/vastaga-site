@@ -1,6 +1,6 @@
-# Cartographer — public site
+# Vastaga, public site
 
-Static site for Cartographer: the pitch, the trust doctrine, the privacy
+Static site for Vastaga: the pitch, the trust doctrine, the privacy
 model, the research behind the profile markers, the open-core stance, and
 a waitlist. No framework, no trackers, no
 analytics, no cookies. The repo is the pipeline: push to `main` and GitHub
@@ -16,19 +16,19 @@ build.mjs             zero-dependency build (Node 18+): stamps config into
                       src/ templates, writes committed output to site/
 src/partials/         shared head, header, footer
 src/pages/            one source file per page (meta block + body)
-site/                 the deployed directory — committed, viewable as-is
+site/                 the deployed directory, committed, viewable as-is
 site/assets/          CSS, JS, favicon (authored directly, not generated)
 scripts/check.py      local checks: links, titles, HTML structure, YAML,
                       waitlist fallback, JSON-LD, llms.txt + agents.json,
                       spellcheck (Python 3.10+; PyYAML and pyspellchecker
-                      optional locally — CI installs both; the spelling
+                      optional locally, CI installs both; the spelling
                       allowlist lives in scripts/spelling-allow.txt)
 .github/workflows/    Pages deploy (verifies the committed build first)
 ```
 
 ## Preview locally
 
-One command — no build needed, the built site is committed:
+One command, no build needed, the built site is committed:
 
 ```
 python -m http.server 8000 --directory site
@@ -42,7 +42,7 @@ Then open http://localhost:8000/.
    (CSS/JS live directly in `site/assets/`).
 2. `node build.mjs`
 3. `python scripts/check.py`
-4. Commit — including the regenerated files under `site/`. CI fails the
+4. Commit, including the regenerated files under `site/`. CI fails the
    deploy if the committed build is stale.
 
 Renaming the product is one line: change `productName` in
@@ -52,8 +52,8 @@ Renaming the product is one line: change `productName` in
 
 | Key | Empty means | Filled means |
 |---|---|---|
-| `productName` | — | the name stamped across every page |
-| `tagline` | — | reserved for shared copy |
+| `productName` |, | the name stamped across every page |
+| `tagline` |, | reserved for shared copy |
 | `siteUrl` | JSON-LD blocks omit `url` fields | JSON-LD carries per-page urls under this origin (fill once the site is actually served) |
 | `waitlistEmail` | mailto fallback opens a draft with no recipient and tells the visitor to hold it | mailto fallback addresses this mailbox |
 | `repoUrl` | open-source page says "the repository opens with launch" | open-source page links the repo |
@@ -94,20 +94,20 @@ nothing else.
 fails if the committed `site/` is stale, runs `scripts/check.py`, then
 publishes `site/` with `actions/upload-pages-artifact` + `deploy-pages`.
 
-One-time repo setup — same commands in PowerShell and bash (replace
+One-time repo setup, same commands in PowerShell and bash (replace
 `OWNER` with the repo owner; see FINAL_NOTES.md for the exact state of
 this copy):
 
 ```
 gh auth login
-gh repo create cartographer-site --private --source . --push
-gh api repos/OWNER/cartographer-site/pages -X POST -f build_type=workflow
+gh repo create vastaga-site --private --source . --push
+gh api repos/OWNER/vastaga-site/pages -X POST -f build_type=workflow
 ```
 
 Or in the GitHub UI: Settings → Pages → Source: **GitHub Actions**.
 
 Note: GitHub Pages on a **private** repo requires a paid plan (Pro/Team).
-On a free account, either make the repo public at launch or upgrade —
+On a free account, either make the repo public at launch or upgrade , 
 the workflow itself is identical either way.
 
 ## Custom domain
@@ -116,15 +116,15 @@ Actions-based Pages deploys ignore a CNAME file in the artifact, so the
 domain is set on the repo, not in this tree:
 
 ```
-gh api repos/OWNER/cartographer-site/pages -X PUT -f cname=your-domain.example.com
+gh api repos/OWNER/vastaga-site/pages -X PUT -f cname=your-domain.example.com
 ```
 
 (or Settings → Pages → Custom domain), then point the domain's DNS at
 GitHub Pages. `site/CNAME.example` sits in the tree only as a reminder of
-the chosen domain — update it when you decide, or delete it. Until then
-the site lives at `https://OWNER.github.io/cartographer-site/` — all
+the chosen domain, update it when you decide, or delete it. Until then
+the site lives at `https://OWNER.github.io/vastaga-site/`, all
 internal links are relative, so both work.
 
 ## License
 
-MIT — see LICENSE.
+MIT, see LICENSE.

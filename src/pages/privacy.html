@@ -1,13 +1,13 @@
 <!--meta
 slug: privacy
-title: Privacy — consent, deletion, portability, local-first
+title: Privacy, consent, deletion, portability, local-first
 description: Consent per source with terminal refusal, deletion that walks derived data, a local-first deployment, portability in development, and a plain list of what is never collected.
 -->
 <section class="page-head">
   <div class="wrap">
     <p class="eyebrow">Privacy</p>
     <h1 class="display">Privacy here is load-bearing, not a settings&nbsp;page.</h1>
-    <p class="lede">This page says, in plain language, what {{PRODUCT_NAME}} does with what it learns — and what it is built to be unable to do. It applies the same standard to itself as to the product: this site runs no trackers, no analytics, and sets no cookies.</p>
+    <p class="lede">This page says, in plain language, what {{PRODUCT_NAME}} does with what it learns, and what it is built to be unable to do. It applies the same standard to itself as to the product: this site runs no trackers, no analytics, and sets no cookies.</p>
   </div>
 </section>
 
@@ -15,7 +15,7 @@ description: Consent per source with terminal refusal, deletion that walks deriv
   <div class="wrap prose">
     <p class="eyebrow">Consent</p>
     <h2>Per source. And refusal is terminal.</h2>
-    <p>Nothing is read without an explicit grant, source by source — consent to one source is never stretched to cover another. Consent is a state machine in the code, and its states are not symmetric: <strong>refused is terminal</strong>. There is no code path from "no" back to "ask again." A collector pointed at a refused source doesn't retry quietly; it refuses to run.</p>
+    <p>Nothing is read without an explicit grant, source by source, consent to one source is never stretched to cover another. Consent is a state machine in the code, and its states are not symmetric: <strong>refused is terminal</strong>. There is no code path from "no" back to "ask again." A collector pointed at a refused source doesn't retry quietly; it refuses to run.</p>
     <p>For sources where you want structure without content, a headers-only mode exists: who wrote to whom and when, without reading a single body.</p>
   </div>
 </section>
@@ -24,7 +24,7 @@ description: Consent per source with terminal refusal, deletion that walks deriv
   <div class="wrap prose">
     <p class="eyebrow">Deletion</p>
     <h2>Forgetting that actually forgets.</h2>
-    <p>You can forget a person, by name. Because everything derived in the map is indexed to the episodes it came from, deletion walks the derivations too: the person's episodes go, and every summary or observation that leaned on them is rebuilt without them — not merely hidden, rebuilt. A deletion index records that the forgetting happened without keeping what was forgotten.</p>
+    <p>You can forget a person, by name. Because everything derived in the map is indexed to the episodes it came from, deletion walks the derivations too: the person's episodes go, and every summary or observation that leaned on them is rebuilt without them, not merely hidden, rebuilt. A deletion index records that the forgetting happened without keeping what was forgotten.</p>
   </div>
 </section>
 
@@ -32,7 +32,7 @@ description: Consent per source with terminal refusal, deletion that walks deriv
   <div class="wrap prose">
     <p class="eyebrow">Portability</p>
     <h2>Your map is yours. You can leave.</h2>
-    <p>The map is built from your correspondence and it belongs to you. A full export — episodes, profiles, receipts, in open formats — is a launch requirement currently <strong>in development</strong>, and it will not be a loyalty test: leaving with everything is the intended use of it, not the discouraged one.</p>
+    <p>The map is built from your correspondence and it belongs to you. A full export, episodes, profiles, receipts, in open formats, is a launch requirement currently <strong>in development</strong>, and it will not be a loyalty test: leaving with everything is the intended use of it, not the discouraged one.</p>
   </div>
 </section>
 
@@ -40,7 +40,7 @@ description: Consent per source with terminal refusal, deletion that walks deriv
   <div class="wrap prose">
     <p class="eyebrow">Local-first</p>
     <h2>It runs on your machine.</h2>
-    <p>The reference deployment today is local: the graph lives in a database on your hardware, state in local files. Local is not the afterthought edition — it is where the system was built and tested first. One honest caveat: the deeper reading pass sends text to a language model to do its coding, and which model — including where it runs — is your configuration choice, not ours. Hosted conveniences beyond that are optional additions, never requirements.</p>
+    <p>The reference deployment today is local: the graph lives in a database on your hardware, state in local files. Local is not the afterthought edition, it is where the system was built and tested first. One honest caveat: the deeper reading pass sends text to a language model to do its coding, and which model, including where it runs, is your configuration choice, not ours. Hosted conveniences beyond that are optional additions, never requirements.</p>
   </div>
 </section>
 
@@ -49,10 +49,10 @@ description: Consent per source with terminal refusal, deletion that walks deriv
     <p class="eyebrow">Never collected</p>
     <h2>What it will not take, at any setting.</h2>
     <ul>
-      <li><strong>Anything from a source you haven't granted.</strong> No grant, no read — and a refusal ends the question permanently.</li>
+      <li><strong>Anything from a source you haven't granted.</strong> No grant, no read, and a refusal ends the question permanently.</li>
       <li><strong>Content from a headers-only source.</strong> Structure only means structure only.</li>
-      <li><strong>Judgments on the never-scored list.</strong> Your raw mail stays your raw mail — but no judgment on the banned list is ever derived from it: no discretion or trustworthiness scores, no clinical labels, nothing computed on protected attributes. The ban is enforced in code, not in policy.</li>
-      <li><strong>Anything at all from this website.</strong> No trackers, no analytics, no cookies. The waitlist form stores exactly the fields you can see, only when you submit them — and a reply to any note we send you, asking to be deleted, deletes it.</li>
+      <li><strong>Judgments on the never-scored list.</strong> Your raw mail stays your raw mail, but no judgment on the banned list is ever derived from it: no discretion or trustworthiness scores, no clinical labels, nothing computed on protected attributes. The ban is enforced in code, not in policy.</li>
+      <li><strong>Anything at all from this website.</strong> No trackers, no analytics, no cookies. The waitlist form stores exactly the fields you can see, only when you submit them, and a reply to any note we send you, asking to be deleted, deletes it.</li>
     </ul>
     <p class="section-more"><a href="{{ROOT}}open-source/">Next: why you'll be able to check all of this</a></p>
   </div>

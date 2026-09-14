@@ -1,6 +1,6 @@
 <!--meta
 slug: how-it-works
-title: How {{PRODUCT_NAME}} works — two loops, receipts, and no send button
+title: How {{PRODUCT_NAME}} works, two loops, receipts, and no send button
 description: Two loops: a consent-gated mapping loop that learns how you actually correspond, and a retrieval ritual that assembles constraints, knowns, and honest asks before anything is drafted. Nothing sends itself.
 -->
 <section class="page-head">
@@ -41,7 +41,7 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
         <g class="dg-node">
           <rect x="223" y="178" width="134" height="88" rx="2"/>
           <text class="dg-label" x="290" y="214" text-anchor="middle">The map</text>
-          <text class="dg-sub" x="290" y="236" text-anchor="middle">who, what, when —</text>
+          <text class="dg-sub" x="290" y="236" text-anchor="middle">who, what, when , </text>
           <text class="dg-sub" x="290" y="252" text-anchor="middle">and when it stopped</text>
         </g>
         <g class="dg-node">
@@ -85,7 +85,7 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
           <line x1="710" y1="342" x2="710" y2="374"/>
           <line x1="770" y1="342" x2="770" y2="374"/>
         </g>
-        <text class="dg-label" x="470" y="424" text-anchor="middle">Episodes — the actual messages</text>
+        <text class="dg-label" x="470" y="424" text-anchor="middle">Episodes, the actual messages</text>
         <text class="dg-sub" x="470" y="446" text-anchor="middle">every statement above keeps its receipts down here</text>
       </svg>
       <figcaption>Sources flow through the consent gate into the map; the ritual assembles draft context from the map; you decide what leaves. Everything above the line answers to the episodes below it.</figcaption>
@@ -97,9 +97,9 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
   <div class="wrap prose">
     <p class="eyebrow">Loop one</p>
     <h2>The mapping loop</h2>
-    <p>With your consent — granted source by source, never assumed — collectors read your own correspondence, read-only. Every message becomes an <strong>episode</strong>: a record tagged, at the moment it's written down, with who was involved. Untagged material can't enter the map at all; the schema refuses it.</p>
-    <p>The map itself is <strong>bitemporal</strong>: it stores not just what's true but when it was true. People change roles. Relationships end. The map keeps the fact and its dates, and retrieval respects them — ask about last spring and you get last spring's truth, not today's retrofitted onto it.</p>
-    <p>The map is built in two passes. A structural pass first: who answers whom, what stalls, which commitments are still open, which threads you dropped. Then a deeper, budgeted reading pass turns what happened into observations — and that budget is a hard stop, not a suggestion. Every observation the deeper pass produces must carry receipts. No receipts, no observation.</p>
+    <p>With your consent, granted source by source, never assumed, collectors read your own correspondence, read-only. Every message becomes an <strong>episode</strong>: a record tagged, at the moment it's written down, with who was involved. Untagged material can't enter the map at all; the schema refuses it.</p>
+    <p>The map itself is <strong>bitemporal</strong>: it stores not just what's true but when it was true. People change roles. Relationships end. The map keeps the fact and its dates, and retrieval respects them, ask about last spring and you get last spring's truth, not today's retrofitted onto it.</p>
+    <p>The map is built in two passes. A structural pass first: who answers whom, what stalls, which commitments are still open, which threads you dropped. Then a deeper, budgeted reading pass turns what happened into observations, and that budget is a hard stop, not a suggestion. Every observation the deeper pass produces must carry receipts. No receipts, no observation.</p>
   </div>
 </section>
 
@@ -109,9 +109,9 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
     <h2>The retrieval ritual</h2>
     <p>When you're about to write to someone, your assistant calls the ritual, and the ritual assembles a packet in a strict order:</p>
     <ul>
-      <li><strong>Constraints first.</strong> What must not be touched is computed before anything is weighed or ranked: ended relationships, sensitive contexts, the explicit walls you've drawn. (Walls today match on the people involved; walls that understand topics are in development.) Relevance never gets to outrun restraint — the filters run before the weights, structurally, not as a post-hoc check.</li>
+      <li><strong>Constraints first.</strong> What must not be touched is computed before anything is weighed or ranked: ended relationships, sensitive contexts, the explicit walls you've drawn. (Walls today match on the people involved; walls that understand topics are in development.) Relevance never gets to outrun restraint, the filters run before the weights, structurally, not as a post-hoc check.</li>
       <li><strong>Then knowns.</strong> What the map can say about this person, with receipts attached and a provisional flag on anything that hasn't earned better.</li>
-      <li><strong>Then asks.</strong> What the map can't say yet, stated as plain questions for you — not filled in with guesses.</li>
+      <li><strong>Then asks.</strong> What the map can't say yet, stated as plain questions for you, not filled in with guesses.</li>
     </ul>
     <p>The packet goes to whatever drafting tool you use. The system is model-agnostic on purpose: it supplies context and constraints over an open protocol; it doesn't care which assistant does the writing.</p>
   </div>
@@ -121,7 +121,7 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
   <div class="wrap prose">
     <p class="eyebrow">Receipts</p>
     <h2>Every statement links to real evidence.</h2>
-    <p>Each profile statement in the map is indexed to the episodes it came from — the actual messages. That isn't a nice-to-have in the data model; it's a gate at display time. A statement that arrives without receipts is refused: the system declines to show it rather than show it naked. There is a test that fails if that refusal ever stops working.</p>
+    <p>Each profile statement in the map is indexed to the episodes it came from, the actual messages. That isn't a nice-to-have in the data model; it's a gate at display time. A statement that arrives without receipts is refused: the system declines to show it rather than show it naked. There is a test that fails if that refusal ever stops working.</p>
   </div>
 </section>
 
@@ -129,7 +129,7 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
   <div class="wrap prose">
     <p class="eyebrow">Confidence gating</p>
     <h2>It asks. It never guesses.</h2>
-    <p>Every observation sits above or below an evidence floor. Below the floor, the system doesn't round up: scores are withheld, sensible priors are labeled as priors, and you get a short list of plain questions instead of a confident answer. An unfamiliar contact gets questions, never silence and never invention. And everything, floor or no floor, carries a provisional flag wherever it goes — an admission the system never quietly graduates out of.</p>
+    <p>Every observation sits above or below an evidence floor. Below the floor, the system doesn't round up: scores are withheld, sensible priors are labeled as priors, and you get a short list of plain questions instead of a confident answer. An unfamiliar contact gets questions, never silence and never invention. And everything, floor or no floor, carries a provisional flag wherever it goes, an admission the system never quietly graduates out of.</p>
   </div>
 </section>
 
@@ -137,7 +137,7 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
   <div class="wrap prose">
     <p class="eyebrow">The missing feature</p>
     <h2>Nothing sends itself.</h2>
-    <p>There is no send path in the system — not a disabled one, not a flagged-off one. None. Its live connections to your accounts are read-only. The draft ends in your hands, and what leaves is what you chose to send. This is checked by an automated sweep of the codebase, so it stays true by test rather than by promise.</p>
+    <p>There is no send path in the system, not a disabled one, not a flagged-off one. None. Its live connections to your accounts are read-only. The draft ends in your hands, and what leaves is what you chose to send. This is checked by an automated sweep of the codebase, so it stays true by test rather than by promise.</p>
   </div>
 </section>
 
@@ -145,7 +145,7 @@ description: Two loops: a consent-gated mapping loop that learns how you actuall
   <div class="wrap prose">
     <p class="eyebrow">Where this stands today</p>
     <h2>What you just read is built, not projected.</h2>
-    <p>The architecture on this page — the consent gate, the bitemporal map, both mining passes, the ritual, the receipt and confidence gates — is implemented and tested against a synthetic corpus with hand-computed expected results. Live mailbox runs are the current work in development, and this page will say so until they're not.</p>
+    <p>The architecture on this page, the consent gate, the bitemporal map, both mining passes, the ritual, the receipt and confidence gates, is implemented and tested against a synthetic corpus with hand-computed expected results. Live mailbox runs are the current work in development, and this page will say so until they're not.</p>
     <p class="section-more"><a href="{{ROOT}}principles/">Next: the rules it all answers to</a></p>
   </div>
 </section>
