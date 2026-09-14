@@ -1,0 +1,43 @@
+# Site lexicon for scripts/check.py's spellcheck pass. One word per line,
+# case-insensitive; "#" starts a comment. Only add words after reading them
+# in context — this file is where typos go to hide if it grows carelessly.
+
+# product + protocol vocabulary
+vastaga
+cartographer
+graphiti
+falkordb
+mcp
+stdio
+json
+jsonld
+llms
+txt
+circumplex
+bitemporal
+
+# ordinary tech/product words the dictionary lacks
+analytics
+backend
+codebase
+entrypoint
+knowns
+metadata
+misconfigure
+pre           # "pre-launch" tokenizes as pre + launch
+hoc           # "ad hoc"
+resummarize
+screenshots
+scrollable
+vendored
+venvs
+waitlist
+
+# code + config identifiers that appear in visible snippets
+venv
+exe
+args
+cwd
+config
+mcpserver
+mcpservers

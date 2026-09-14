@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Vastaga works — two loops, receipts, and no send button</title>
+<meta name="description" content="Two loops: a consent-gated mapping loop that learns how you actually correspond, and a retrieval ritual that assembles constraints, knowns, and honest asks before anything is drafted. Nothing sends itself.">
+<meta property="og:title" content="How Vastaga works — two loops, receipts, and no send button">
+<meta property="og:description" content="Two loops: a consent-gated mapping loop that learns how you actually correspond, and a retrieval ritual that assembles constraints, knowns, and honest asks before anything is drafted. Nothing sends itself.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"How Vastaga works — two loops, receipts, and no send button","description":"Two loops: a consent-gated mapping loop that learns how you actually correspond, and a retrieval ritual that assembles constraints, knowns, and honest asks before anything is drafted. Nothing sends itself.","isPartOf":{"@type":"WebSite","name":"Vastaga","description":"Your words. Your relationships. Receipts for everything."}}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/main.css">
+<script defer src="../config.js"></script>
+<script defer src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="../" data-slug="index">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.25"/>
+        <path d="M12 3.5 L13.8 10.2 L20.5 12 L13.8 13.8 L12 20.5 L10.2 13.8 L3.5 12 L10.2 10.2 Z" fill="var(--brass)" stroke="none"/>
+      </svg>
+      <span>Vastaga</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../how-it-works/" data-slug="how-it-works" aria-current="page">How it works</a>
+      <a href="../principles/" data-slug="principles">Principles</a>
+      <a href="../privacy/" data-slug="privacy">Privacy</a>
+      <a href="../research/" data-slug="research">Research</a>
+      <a href="../open-source/" data-slug="open-source">Open source</a>
+      <a class="nav-cta" href="../waitlist/" data-slug="waitlist">Waitlist</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h1 class="display">Two loops. Neither one can send a&nbsp;word.</h1>
+    <p class="lede">One loop quietly maps how you actually correspond. The other hands you what matters in the moment you write. Between them sits everything this page explains: receipts, confidence gating, and the deliberate absence of a send button.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <figure class="diagram" role="region" aria-label="The two-loop architecture diagram, horizontally scrollable" tabindex="0">
+      <svg viewBox="0 0 960 470" role="img" aria-labelledby="dg-title dg-desc">
+        <title id="dg-title">The two-loop architecture</title>
+        <desc id="dg-desc">Your sources flow through a consent gate into the map. The mapping loop cycles between sources and the map in the background. When you write, the ritual reads the map, assembles draft context with receipts attached, and hands it to you. You are the only send. Every statement in the map links down to episodes, the actual messages.</desc>
+        <defs>
+          <marker id="dg-arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="var(--brass)"/>
+          </marker>
+        </defs>
+
+        <!-- loop arcs -->
+        <path class="dg-loop" d="M 95 160 C 95 96, 290 96, 290 160" marker-end="url(#dg-arrowhead)"/>
+        <path class="dg-loop" d="M 290 175 C 290 122, 95 122, 95 175" marker-end="url(#dg-arrowhead)"/>
+        <text class="dg-loop-label" x="192" y="86" text-anchor="middle">the mapping loop · consent-gated · background</text>
+
+        <path class="dg-loop" d="M 480 160 C 480 82, 866 82, 866 160" marker-end="url(#dg-arrowhead)"/>
+        <text class="dg-loop-label" x="673" y="72" text-anchor="middle">the ritual · runs only when you write</text>
+
+        <!-- nodes -->
+        <g class="dg-node">
+          <rect x="28" y="178" width="134" height="88" rx="2"/>
+          <text class="dg-label" x="95" y="214" text-anchor="middle">Your sources</text>
+          <text class="dg-sub" x="95" y="236" text-anchor="middle">mail, read-only,</text>
+          <text class="dg-sub" x="95" y="252" text-anchor="middle">consent per source</text>
+        </g>
+        <g class="dg-node">
+          <rect x="223" y="178" width="134" height="88" rx="2"/>
+          <text class="dg-label" x="290" y="214" text-anchor="middle">The map</text>
+          <text class="dg-sub" x="290" y="236" text-anchor="middle">who, what, when —</text>
+          <text class="dg-sub" x="290" y="252" text-anchor="middle">and when it stopped</text>
+        </g>
+        <g class="dg-node">
+          <rect x="413" y="178" width="134" height="88" rx="2"/>
+          <text class="dg-label" x="480" y="214" text-anchor="middle">The ritual</text>
+          <text class="dg-sub" x="480" y="236" text-anchor="middle">constraints first,</text>
+          <text class="dg-sub" x="480" y="252" text-anchor="middle">then knowns, then asks</text>
+        </g>
+        <g class="dg-node">
+          <rect x="603" y="178" width="134" height="88" rx="2"/>
+          <text class="dg-label" x="670" y="214" text-anchor="middle">Draft context</text>
+          <text class="dg-sub" x="670" y="236" text-anchor="middle">receipts attached,</text>
+          <text class="dg-sub" x="670" y="252" text-anchor="middle">marked provisional</text>
+        </g>
+        <g class="dg-node dg-node-you">
+          <rect x="799" y="178" width="134" height="88" rx="2"/>
+          <text class="dg-label" x="866" y="214" text-anchor="middle">You</text>
+          <text class="dg-sub" x="866" y="236" text-anchor="middle">the only send</text>
+          <text class="dg-sub" x="866" y="252" text-anchor="middle">in the system</text>
+        </g>
+
+        <!-- flow arrows -->
+        <line class="dg-arrow" x1="162" y1="222" x2="217" y2="222" marker-end="url(#dg-arrowhead)"/>
+        <line class="dg-arrow" x1="357" y1="222" x2="407" y2="222" marker-end="url(#dg-arrowhead)"/>
+        <line class="dg-arrow" x1="547" y1="222" x2="597" y2="222" marker-end="url(#dg-arrowhead)"/>
+        <line class="dg-arrow" x1="737" y1="222" x2="793" y2="222" marker-end="url(#dg-arrowhead)"/>
+        <text class="dg-gate" x="190" y="210" text-anchor="middle">consent</text>
+        <text class="dg-gate" x="190" y="248" text-anchor="middle">gate</text>
+
+        <!-- receipts strip -->
+        <line class="dg-drop" x1="290" y1="266" x2="290" y2="330"/>
+        <line class="dg-drop" x1="670" y1="266" x2="670" y2="330"/>
+        <rect class="dg-strip" x="120" y="330" width="700" height="56" rx="2"/>
+        <g class="dg-ticks">
+          <line x1="170" y1="342" x2="170" y2="374"/>
+          <line x1="260" y1="342" x2="260" y2="374"/>
+          <line x1="350" y1="342" x2="350" y2="374"/>
+          <line x1="440" y1="342" x2="440" y2="374"/>
+          <line x1="530" y1="342" x2="530" y2="374"/>
+          <line x1="620" y1="342" x2="620" y2="374"/>
+          <line x1="710" y1="342" x2="710" y2="374"/>
+          <line x1="770" y1="342" x2="770" y2="374"/>
+        </g>
+        <text class="dg-label" x="470" y="424" text-anchor="middle">Episodes — the actual messages</text>
+        <text class="dg-sub" x="470" y="446" text-anchor="middle">every statement above keeps its receipts down here</text>
+      </svg>
+      <figcaption>Sources flow through the consent gate into the map; the ritual assembles draft context from the map; you decide what leaves. Everything above the line answers to the episodes below it.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">Loop one</p>
+    <h2>The mapping loop</h2>
+    <p>With your consent — granted source by source, never assumed — collectors read your own correspondence, read-only. Every message becomes an <strong>episode</strong>: a record tagged, at the moment it's written down, with who was involved. Untagged material can't enter the map at all; the schema refuses it.</p>
+    <p>The map itself is <strong>bitemporal</strong>: it stores not just what's true but when it was true. People change roles. Relationships end. The map keeps the fact and its dates, and retrieval respects them — ask about last spring and you get last spring's truth, not today's retrofitted onto it.</p>
+    <p>The map is built in two passes. A structural pass first: who answers whom, what stalls, which commitments are still open, which threads you dropped. Then a deeper, budgeted reading pass turns what happened into observations — and that budget is a hard stop, not a suggestion. Every observation the deeper pass produces must carry receipts. No receipts, no observation.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">Loop two</p>
+    <h2>The retrieval ritual</h2>
+    <p>When you're about to write to someone, your assistant calls the ritual, and the ritual assembles a packet in a strict order:</p>
+    <ul>
+      <li><strong>Constraints first.</strong> What must not be touched is computed before anything is weighed or ranked: ended relationships, sensitive contexts, the explicit walls you've drawn. (Walls today match on the people involved; walls that understand topics are in development.) Relevance never gets to outrun restraint — the filters run before the weights, structurally, not as a post-hoc check.</li>
+      <li><strong>Then knowns.</strong> What the map can say about this person, with receipts attached and a provisional flag on anything that hasn't earned better.</li>
+      <li><strong>Then asks.</strong> What the map can't say yet, stated as plain questions for you — not filled in with guesses.</li>
+    </ul>
+    <p>The packet goes to whatever drafting tool you use. The system is model-agnostic on purpose: it supplies context and constraints over an open protocol; it doesn't care which assistant does the writing.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">Receipts</p>
+    <h2>Every statement links to real evidence.</h2>
+    <p>Each profile statement in the map is indexed to the episodes it came from — the actual messages. That isn't a nice-to-have in the data model; it's a gate at display time. A statement that arrives without receipts is refused: the system declines to show it rather than show it naked. There is a test that fails if that refusal ever stops working.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">Confidence gating</p>
+    <h2>It asks. It never guesses.</h2>
+    <p>Every observation sits above or below an evidence floor. Below the floor, the system doesn't round up: scores are withheld, sensible priors are labeled as priors, and you get a short list of plain questions instead of a confident answer. An unfamiliar contact gets questions, never silence and never invention. And everything, floor or no floor, carries a provisional flag wherever it goes — an admission the system never quietly graduates out of.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">The missing feature</p>
+    <h2>Nothing sends itself.</h2>
+    <p>There is no send path in the system — not a disabled one, not a flagged-off one. None. Its live connections to your accounts are read-only. The draft ends in your hands, and what leaves is what you chose to send. This is checked by an automated sweep of the codebase, so it stays true by test rather than by promise.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">Where this stands today</p>
+    <h2>What you just read is built, not projected.</h2>
+    <p>The architecture on this page — the consent gate, the bitemporal map, both mining passes, the ritual, the receipt and confidence gates — is implemented and tested against a synthetic corpus with hand-computed expected results. Live mailbox runs are the current work in development, and this page will say so until they're not.</p>
+    <p class="section-more"><a href="../principles/">Next: the rules it all answers to</a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-id">
+        <p class="foot-word">Vastaga</p>
+        <p class="foot-note">Pre-launch, and honest about it. <a href="../waitlist/">Add yourself to the waitlist.</a></p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="../how-it-works/">How it works</a>
+        <a href="../principles/">Principles</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../research/">Research</a>
+        <a href="../open-source/">Open source</a>
+        <a href="../waitlist/">Waitlist</a>
+      </nav>
+    </div>
+    <p class="foot-line">No trackers. No analytics. No cookies. This site collects nothing unless you type it into the waitlist form and press send.</p>
+  </div>
+</footer>
+</body>
+</html>

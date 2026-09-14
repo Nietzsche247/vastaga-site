@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the Vastaga waitlist</title>
+<meta name="description" content="Leave an email — optionally a name and one line about what you'd use it for. No trackers, no sharing, one email at launch.">
+<meta property="og:title" content="Join the Vastaga waitlist">
+<meta property="og:description" content="Leave an email — optionally a name and one line about what you'd use it for. No trackers, no sharing, one email at launch.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Join the Vastaga waitlist","description":"Leave an email — optionally a name and one line about what you'd use it for. No trackers, no sharing, one email at launch.","isPartOf":{"@type":"WebSite","name":"Vastaga","description":"Your words. Your relationships. Receipts for everything."}}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/main.css">
+<script defer src="../config.js"></script>
+<script defer src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="../" data-slug="index">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.25"/>
+        <path d="M12 3.5 L13.8 10.2 L20.5 12 L13.8 13.8 L12 20.5 L10.2 13.8 L3.5 12 L10.2 10.2 Z" fill="var(--brass)" stroke="none"/>
+      </svg>
+      <span>Vastaga</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../how-it-works/" data-slug="how-it-works">How it works</a>
+      <a href="../principles/" data-slug="principles">Principles</a>
+      <a href="../privacy/" data-slug="privacy">Privacy</a>
+      <a href="../research/" data-slug="research">Research</a>
+      <a href="../open-source/" data-slug="open-source">Open source</a>
+      <a class="nav-cta" href="../waitlist/" data-slug="waitlist" aria-current="page">Waitlist</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Waitlist</p>
+    <h1 class="display">You'll hear from us once, when it's&nbsp;real.</h1>
+    <p class="lede">An email address — and, if you feel like it, a name and one line about what you'd use it for. That's all we ask, because that's all we need. No launch-date theater in the meantime.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <form id="waitlist-form" class="waitlist-form" novalidate>
+      <div class="field">
+        <label for="wl-name">Name <span class="optional">optional</span></label>
+        <input id="wl-name" name="name" type="text" autocomplete="name" maxlength="120">
+      </div>
+      <div class="field">
+        <label for="wl-email">Email</label>
+        <input id="wl-email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="wl-email-error">
+        <p class="field-error" id="wl-email-error" role="alert" hidden>That doesn't look like an email address.</p>
+      </div>
+      <div class="field">
+        <label for="wl-use">What would you use it for? <span class="optional">optional, one line</span></label>
+        <input id="wl-use" name="use_case" type="text" maxlength="280">
+      </div>
+      <div class="field hp-field" aria-hidden="true">
+        <label for="wl-website">Website</label>
+        <input id="wl-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <button class="button" type="submit" disabled data-enable-on-js>Join the waitlist</button>
+      <p class="form-mode" id="form-mode">This copy of the site has no waitlist backend configured yet, so the form can't take entries — check back shortly.</p>
+    </form>
+
+    <div id="waitlist-done" class="waitlist-done" hidden>
+      <h2 id="waitlist-done-title">You're on the list.</h2>
+      <p id="waitlist-done-text">We'll write once, when there is something real to show — and you can reply to that email to be removed at any time.</p>
+    </div>
+
+    <noscript>
+      <p class="form-mode">The button above stays disabled without JavaScript — the script's only job is composing the submission; there is still no tracking of any kind. Without it there is no way to join yet; the direct waitlist address will be published here once it exists.</p>
+    </noscript>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">The fine print, which is short</p>
+    <ul>
+      <li>The form stores exactly the fields you can see, and only when you submit them.</li>
+      <li>No trackers, no analytics, no cookies — on this page or any other.</li>
+      <li>Your address is never shared, and never used for anything except the launch note.</li>
+      <li>Ask to be deleted — a reply to anything we've sent you works — and you will be, waitlist entry included.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-id">
+        <p class="foot-word">Vastaga</p>
+        <p class="foot-note">Pre-launch, and honest about it. <a href="../waitlist/">Add yourself to the waitlist.</a></p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="../how-it-works/">How it works</a>
+        <a href="../principles/">Principles</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../research/">Research</a>
+        <a href="../open-source/">Open source</a>
+        <a href="../waitlist/">Waitlist</a>
+      </nav>
+    </div>
+    <p class="foot-line">No trackers. No analytics. No cookies. This site collects nothing unless you type it into the waitlist form and press send.</p>
+  </div>
+</footer>
+</body>
+</html>

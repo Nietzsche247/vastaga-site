@@ -1,0 +1,9 @@
+# instance/build-session documents — never published with the site
+_pack/
+
+# environment noise
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db

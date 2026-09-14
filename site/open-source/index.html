@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source — the open-core stance</title>
+<meta name="description" content="Vastaga's open-core stance: the trust doctrine and its enforcement will be open to inspection; the hosted convenience is the product.">
+<meta property="og:title" content="Open source — the open-core stance">
+<meta property="og:description" content="Vastaga's open-core stance: the trust doctrine and its enforcement will be open to inspection; the hosted convenience is the product.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Open source — the open-core stance","description":"Vastaga's open-core stance: the trust doctrine and its enforcement will be open to inspection; the hosted convenience is the product.","isPartOf":{"@type":"WebSite","name":"Vastaga","description":"Your words. Your relationships. Receipts for everything."}}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/main.css">
+<script defer src="../config.js"></script>
+<script defer src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="../" data-slug="index">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.25"/>
+        <path d="M12 3.5 L13.8 10.2 L20.5 12 L13.8 13.8 L12 20.5 L10.2 13.8 L3.5 12 L10.2 10.2 Z" fill="var(--brass)" stroke="none"/>
+      </svg>
+      <span>Vastaga</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../how-it-works/" data-slug="how-it-works">How it works</a>
+      <a href="../principles/" data-slug="principles">Principles</a>
+      <a href="../privacy/" data-slug="privacy">Privacy</a>
+      <a href="../research/" data-slug="research">Research</a>
+      <a href="../open-source/" data-slug="open-source" aria-current="page">Open source</a>
+      <a class="nav-cta" href="../waitlist/" data-slug="waitlist">Waitlist</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Open source</p>
+    <h1 class="display">A doctrine you can read beats one you have to take on&nbsp;faith.</h1>
+    <p class="lede">Vastaga is being built open-core. The short version: the parts that ask for your trust will be open to inspection; the parts that ask for your money are convenience, not secrets about you.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">The stance</p>
+    <h2>What will be open</h2>
+    <p>The trust doctrine and its enforcement — the constraint layer that runs filters before weights, the consent state machine with its terminal refusal, the display gates that refuse receipt-less statements, the binding never-scored list — together with the tests that prove each rule. If this site claims the code enforces something, the plan is that you can go read the code and the test that holds it there.</p>
+    <h2>What stays hosted</h2>
+    <p>The conveniences around the core: managed hosting and sync, connected accounts, the operational budget and scheduling around mining, support. Paying is for not having to run it yourself — never for finding out what it does.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap prose">
+    <p class="eyebrow">The repository</p>
+    <h2>Where the code is</h2>
+    <p id="repo-slot" class="repo-slot">The repository opens with launch. Until then, this page — and the <a href="../principles/">principles</a> it summarizes — is the public record, and the waitlist is where you'll hear when the code is readable.</p>
+    <p class="section-more"><a href="../waitlist/">Join the waitlist</a></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="prose">
+      <p class="eyebrow">Connect an agent</p>
+      <h2>One server, any MCP client.</h2>
+      <p>Vastaga serves its map to agents over the Model Context Protocol — a local process speaking MCP over stdio, run from the repository root with its graph store up (<code>docker compose up -d --wait falkordb</code>). The configurations below reference the build's real entrypoint, published now so that connecting a client is a paste, not a project, the day the repository opens. Interpreter paths use the POSIX venv layout (<code>.venv/bin/python</code>); the same venv on Windows exposes <code>.venv/Scripts/python.exe</code>.</p>
+      <p>The labels are honest: <strong>verified</strong> means the exact invocation answered a standard MCP handshake against the running server on 2026-07-07, during the pass that built this page; <strong>expected-compatible</strong> means the client speaks standard MCP but has not been connected to this server yet.</p>
+    </div>
+    <div class="integrations">
+      <div class="integration-card">
+        <h3>Any MCP client</h3>
+        <p class="card-status is-verified">Verified</p>
+        <p class="card-note">The raw server command, as verified on Windows on 2026-07-07: it answered an MCP initialize and listed its tools. On POSIX the interpreter is <code>.venv/bin/python</code>.</p>
+        <div class="snippet">
+          <pre><code>cd /path/to/cartographer
+docker compose up -d --wait falkordb
+.venv/Scripts/python -m mcpserver.server</code></pre>
+          <button type="button" class="copy-btn" data-copy aria-label="Copy the raw server command" hidden>Copy</button>
+        </div>
+      </div>
+      <div class="integration-card">
+        <h3>Claude Code</h3>
+        <p class="card-status">Expected-compatible</p>
+        <p class="card-note">The build's own documented install command, verbatim — the machine it was built on runs Windows; swap in <code>.venv/bin/python</code> on POSIX. Run from the repository root.</p>
+        <div class="snippet">
+          <pre><code>cd /path/to/cartographer
+claude mcp add cartographer -- .venv/Scripts/python.exe -m mcpserver.server</code></pre>
+          <button type="button" class="copy-btn" data-copy aria-label="Copy the Claude Code command" hidden>Copy</button>
+        </div>
+      </div>
+      <div class="integration-card">
+        <h3>Claude Desktop</h3>
+        <p class="card-status">Expected-compatible</p>
+        <p class="card-note">A local server entry in <code>claude_desktop_config.json</code> — command and args only: this client sets no working directory, and the build's documented install doesn't need one. A hosted connector URL is planned; none exists yet.</p>
+        <div class="snippet">
+          <pre><code>{
+  "mcpServers": {
+    "cartographer": {
+      "command": "/path/to/cartographer/.venv/bin/python",
+      "args": ["-m", "mcpserver.server"]
+    }
+  }
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy aria-label="Copy the Claude Desktop configuration" hidden>Copy</button>
+        </div>
+      </div>
+      <div class="integration-card">
+        <h3>Cursor</h3>
+        <p class="card-status">Expected-compatible</p>
+        <p class="card-note">Project-level <code>.cursor/mcp.json</code> — command and args only, as with Claude Desktop.</p>
+        <div class="snippet">
+          <pre><code>{
+  "mcpServers": {
+    "cartographer": {
+      "command": "/path/to/cartographer/.venv/bin/python",
+      "args": ["-m", "mcpserver.server"]
+    }
+  }
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy aria-label="Copy the Cursor configuration" hidden>Copy</button>
+        </div>
+      </div>
+      <div class="integration-card">
+        <h3>Gemini CLI</h3>
+        <p class="card-status">Expected-compatible</p>
+        <p class="card-note"><code>mcpServers</code> entry in <code>~/.gemini/settings.json</code>. Gemini CLI honors <code>cwd</code>, so the working directory is pinned to the repository root here.</p>
+        <div class="snippet">
+          <pre><code>{
+  "mcpServers": {
+    "cartographer": {
+      "command": "/path/to/cartographer/.venv/bin/python",
+      "args": ["-m", "mcpserver.server"],
+      "cwd": "/path/to/cartographer"
+    }
+  }
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy aria-label="Copy the Gemini CLI configuration" hidden>Copy</button>
+        </div>
+      </div>
+      <div class="integration-card">
+        <h3>OpenCode-style CLIs</h3>
+        <p class="card-status">Expected-compatible</p>
+        <p class="card-note">Generic local-server MCP config for CLI agents; adapt the key names to your client.</p>
+        <div class="snippet">
+          <pre><code>{
+  "mcp": {
+    "cartographer": {
+      "type": "local",
+      "command": ["/path/to/cartographer/.venv/bin/python", "-m", "mcpserver.server"],
+      "enabled": true
+    }
+  }
+}</code></pre>
+          <button type="button" class="copy-btn" data-copy aria-label="Copy the generic CLI configuration" hidden>Copy</button>
+        </div>
+      </div>
+    </div>
+    <div class="prose">
+      <p class="mr-note">A site about machine-readable context should be machine-readable itself: this one ships <a href="../llms.txt">llms.txt</a> and <a href="../agents.json">agents.json</a> — the latter describes the tool surface behind these configurations, with shipped and planned tools labeled as exactly that.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-id">
+        <p class="foot-word">Vastaga</p>
+        <p class="foot-note">Pre-launch, and honest about it. <a href="../waitlist/">Add yourself to the waitlist.</a></p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="../how-it-works/">How it works</a>
+        <a href="../principles/">Principles</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../research/">Research</a>
+        <a href="../open-source/">Open source</a>
+        <a href="../waitlist/">Waitlist</a>
+      </nav>
+    </div>
+    <p class="foot-line">No trackers. No analytics. No cookies. This site collects nothing unless you type it into the waitlist form and press send.</p>
+  </div>
+</footer>
+</body>
+</html>
