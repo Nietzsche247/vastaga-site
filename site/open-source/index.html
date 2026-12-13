@@ -77,7 +77,7 @@
         <p class="card-status is-verified">Verified</p>
         <p class="card-note">The raw server command, as verified on Windows on 2026-07-07: it answered an MCP initialize and listed its tools. On POSIX the interpreter is <code>.venv/bin/python</code>.</p>
         <div class="snippet">
-          <pre><code>cd /path/to/cartographer
+          <pre><code>cd /path/to/vastaga
 docker compose up -d --wait falkordb
 .venv/Scripts/python -m mcpserver.server</code></pre>
           <button type="button" class="copy-btn" data-copy aria-label="Copy the raw server command" hidden>Copy</button>
@@ -86,10 +86,10 @@ docker compose up -d --wait falkordb
       <div class="integration-card">
         <h3>Claude Code</h3>
         <p class="card-status">Expected-compatible</p>
-        <p class="card-note">The build's own documented install command, verbatim, the machine it was built on runs Windows; swap in <code>.venv/bin/python</code> on POSIX. Run from the repository root.</p>
+        <p class="card-note">The build's documented install command. The machine it was built on runs Windows, so swap in <code>.venv/bin/python</code> on POSIX. Run from the repository root.</p>
         <div class="snippet">
-          <pre><code>cd /path/to/cartographer
-claude mcp add cartographer -- .venv/Scripts/python.exe -m mcpserver.server</code></pre>
+          <pre><code>cd /path/to/vastaga
+claude mcp add vastaga -- .venv/Scripts/python.exe -m mcpserver.server</code></pre>
           <button type="button" class="copy-btn" data-copy aria-label="Copy the Claude Code command" hidden>Copy</button>
         </div>
       </div>
@@ -100,8 +100,8 @@ claude mcp add cartographer -- .venv/Scripts/python.exe -m mcpserver.server</cod
         <div class="snippet">
           <pre><code>{
   "mcpServers": {
-    "cartographer": {
-      "command": "/path/to/cartographer/.venv/bin/python",
+    "vastaga": {
+      "command": "/path/to/vastaga/.venv/bin/python",
       "args": ["-m", "mcpserver.server"]
     }
   }
@@ -116,8 +116,8 @@ claude mcp add cartographer -- .venv/Scripts/python.exe -m mcpserver.server</cod
         <div class="snippet">
           <pre><code>{
   "mcpServers": {
-    "cartographer": {
-      "command": "/path/to/cartographer/.venv/bin/python",
+    "vastaga": {
+      "command": "/path/to/vastaga/.venv/bin/python",
       "args": ["-m", "mcpserver.server"]
     }
   }
@@ -132,10 +132,10 @@ claude mcp add cartographer -- .venv/Scripts/python.exe -m mcpserver.server</cod
         <div class="snippet">
           <pre><code>{
   "mcpServers": {
-    "cartographer": {
-      "command": "/path/to/cartographer/.venv/bin/python",
+    "vastaga": {
+      "command": "/path/to/vastaga/.venv/bin/python",
       "args": ["-m", "mcpserver.server"],
-      "cwd": "/path/to/cartographer"
+      "cwd": "/path/to/vastaga"
     }
   }
 }</code></pre>
@@ -149,9 +149,9 @@ claude mcp add cartographer -- .venv/Scripts/python.exe -m mcpserver.server</cod
         <div class="snippet">
           <pre><code>{
   "mcp": {
-    "cartographer": {
+    "vastaga": {
       "type": "local",
-      "command": ["/path/to/cartographer/.venv/bin/python", "-m", "mcpserver.server"],
+      "command": ["/path/to/vastaga/.venv/bin/python", "-m", "mcpserver.server"],
       "enabled": true
     }
   }
